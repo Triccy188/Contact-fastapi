@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment files
+.env
+.venv/
+env/
+venv/
+
+# VSCode stuff (if you use it)
+.vscode/
+
+# Python packaging
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+
+# Database
+*.sqlite3
+contacts.db
+# Pytest cache
+.pytest_cache/
+
+# IDE/project specific
+.idea/
+
+# MacOS
+.DS_Store
